@@ -1,0 +1,42 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.classpath
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.project
+*.settings/
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment Variables
+.env
+.env.local
+
+# Temporary Files
+*.swp
+*.swo
+*~
+.tmp/
+
+# Build
+build/
+dist/
+*.o
+*.so
+
+# Dependencies
+lib/
+node_modules/
